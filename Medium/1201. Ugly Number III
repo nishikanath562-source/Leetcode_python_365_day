@@ -1,0 +1,35 @@
+class Solution(object):
+    def nthUglyNumber(self, n, a, b, c):
+        def gcd(x, y):
+            while y:
+                x, y = y, x % y
+            return x
+
+        def lcm(x, y):
+            return (x // gcd(x, y)) * y
+
+        la, lb, lc = long(a), long(b), long(c)
+        ab = lcm(la, lb)
+        ac = lcm(la, lc)
+        bc = lcm(lb, lc)
+        abc = lcm(ab, lc)
+
+        def count(num):
+            return (
+                (num // la) + (num // lb) + (num // lc)
+                - (num // ab) - (num // ac) - (num // bc)
+                + (num // abc)
+            )
+
+        low, high = 1L, 2000000000L
+        ans = high
+
+        while low <= high:
+            mid = low + (high - low) // 2
+            if count(mid) >= n:
+                ans = mid
+                high = mid - 1L
+            else:
+                low = mid + 1L
+
+        return int(ans)
