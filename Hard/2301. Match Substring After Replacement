@@ -1,0 +1,15 @@
+import collections
+
+class Solution(object):
+    def matchReplacement(self, s, sub, mappings):
+        h = collections.defaultdict(set)
+        for a, b in mappings:
+            h[a].add(b)
+        l = len(sub)
+        for i in range(len(s) - l + 1):
+            for s_val, sub_val in zip(s[i:i + l], sub):
+                if s_val != sub_val and s_val not in h[sub_val]:
+                    break
+            else:
+                return True
+        return False
