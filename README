@@ -1,0 +1,123 @@
+# 🚀 LeetCode Python Solutions — 365 Days DSA Streak
+
+Welcome to my **LeetCode Python Solutions Repository** 👨‍💻
+
+This repository contains my **daily LeetCode problem solutions in Python**, uploaded consistently to maintain my coding streak and strengthen my Data Structures & Algorithms skills.
+
+---
+
+## 📊 Daily-Challenge
+
+| Streak DAY :- 10 / 365 |
+| --------------------- |
+
+---
+
+## 📊 Progress Tracker
+
+| Difficulty | Solved |
+| ---------- | ------ |
+| Easy       | 1      |
+| Medium     | 6      |
+| Hard       | 3      |
+
+---
+
+## 📌 About This Repository
+
+* 🔥 Daily LeetCode Streak Maintenance
+* 🐍 All solutions written in **Python**
+* 🧠 Focus on **DSA & Problem Solving**
+* 📈 Tracking consistency & growth
+* 💼 Helpful for **placements & portfolio**
+
+---
+
+## 🛠️ Tech Stack
+
+* **Language:** Python 3
+* **Concepts Covered:**
+
+  * Arrays
+  * Strings
+  * Hash Tables
+  * Two Pointers & Sliding Window
+  * Linked List
+  * Stack & Queue
+  * Trees
+  * Graphs
+  * Dynamic Programming
+  * Recursion & Backtracking
+
+---
+
+## 📂 Folder Structure
+
+```
+Leetcode_python_365_day/
+
+├── Easy/
+├── Medium/
+├── Hard/
+└── Daily-Challenge/
+```
+
+* **Easy/** → Beginner friendly problems
+* **Medium/** → Interview level problems
+* **Hard/** → Advanced DSA problems
+* **Daily-Challenge/** → LeetCode daily problems
+
+---
+
+## 📝 Solution Format
+
+Each solution file contains:
+
+* ✅ Problem Name
+* ✅ LeetCode Problem Link
+* ✅ Approach / Explanation
+* ✅ Time Complexity
+* ✅ Space Complexity
+* ✅ Clean Python Code
+
+---
+
+## 🎯 My Goals
+
+* Solve **500+ LeetCode Problems**
+* Master **DSA in Python**
+* Crack **Product-Based Companies**
+* Complete the **365-Day Coding Streak**
+
+---
+
+## 🌟 Why This Repo Matters
+
+This repository represents my:
+
+* Consistency 📈
+* Coding Discipline ⏳
+* Python Expertise 🐍
+* Interview Preparation 💼
+
+---
+
+## 🤝 Contribution
+
+This is a personal streak repository, but suggestions are always welcome.
+
+If you find this helpful, feel free to ⭐ the repo.
+
+---
+
+## 📬 Connect With Me
+
+* GitHub: **nishikanath562-source**
+* LeetCode: *(add your LeetCode profile link)*
+* LinkedIn: *(add your LinkedIn profile link)*
+
+---
+
+### ⭐ Don't forget to Star this Repository if you like it!
+
+Happy Coding 🚀
