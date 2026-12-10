@@ -1,0 +1,12 @@
+class Solution(object):
+    def arrayChange(self, nums, operations):
+        idx_of = {}
+        for i, num in enumerate(nums):
+            idx_of[num] = i
+
+        for from_val, to_val in operations:
+            idx = idx_of.pop(from_val)
+            nums[idx] = to_val
+            idx_of[to_val] = idx
+
+        return nums
