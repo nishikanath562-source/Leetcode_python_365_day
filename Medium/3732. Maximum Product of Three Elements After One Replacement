@@ -1,0 +1,4 @@
+class Solution(object):
+    def maxProduct(self, nums):
+        a = sorted(nums, key=abs, reverse=True)
+        return abs(a[0] * a[1]) * 100000
