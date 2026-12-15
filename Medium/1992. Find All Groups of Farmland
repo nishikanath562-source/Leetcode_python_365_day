@@ -1,0 +1,22 @@
+class Solution(object):
+    def findFarmland(self, land):
+        n, m = len(land), len(land[0])
+        groups = []
+
+        for y in range(n):
+            for x in range(m):
+                if land[y][x] != 1:
+                    continue
+                # top-left corner: nothing farmland above or to the left
+                if (y > 0 and land[y - 1][x] == 1) or (x > 0 and land[y][x - 1] == 1):
+                    continue
+
+                y2, x2 = y, x
+                while y2 + 1 < n and land[y2 + 1][x] == 1:
+                    y2 += 1
+                while x2 + 1 < m and land[y][x2 + 1] == 1:
+                    x2 += 1
+
+                groups.append([y, x, y2, x2])
+
+        return groups
