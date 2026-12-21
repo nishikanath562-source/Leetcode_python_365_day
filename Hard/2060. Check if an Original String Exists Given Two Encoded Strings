@@ -1,0 +1,43 @@
+class Solution(object):
+    def possiblyEquals(self, s1, s2):
+        n1, n2 = len(s1), len(s2)
+        memo = {}
+
+        def dp(ci, cj, diff):
+            if ci == n1 and cj == n2 and diff == 0:
+                return True
+            if ci > n1 or cj > n2:
+                return False
+
+            key = (ci, cj, diff)
+            if key in memo:
+                return memo[key]
+
+            res = False
+            if ci < n1 and s1[ci].isdigit():
+                k, curr = ci, ""
+                while k < n1 and s1[k].isdigit():
+                    curr += s1[k]
+                    k += 1
+                    if dp(k, cj, diff + int(curr)):
+                        res = True
+                        break
+            elif cj < n2 and s2[cj].isdigit():
+                k, curr = cj, ""
+                while k < n2 and s2[k].isdigit():
+                    curr += s2[k]
+                    k += 1
+                    if dp(ci, k, diff - int(curr)):
+                        res = True
+                        break
+            elif diff == 0:
+                res = ci < n1 and cj < n2 and s1[ci] == s2[cj] and dp(ci + 1, cj + 1, 0)
+            elif diff > 0:
+                res = dp(ci, cj + 1, diff - 1)
+            else:
+                res = dp(ci + 1, cj, diff + 1)
+
+            memo[key] = res
+            return res
+
+        return dp(0, 0, 0)
