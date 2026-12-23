@@ -1,0 +1,9 @@
+class Solution(object):
+    def appealSum(self, s):
+        last = {}
+        cur = total = 0
+        for i, ch in enumerate(s):
+            cur += i - last.get(ch, -1)
+            total += cur
+            last[ch] = i
+        return total
