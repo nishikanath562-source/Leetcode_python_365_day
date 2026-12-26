@@ -1,0 +1,6 @@
+class Solution(object):
+    def toggleLightBulbs(self, bulbs):
+        counts = {}
+        for b in bulbs:
+            counts[b] = counts.get(b, 0) + 1
+        return sorted(b for b, c in counts.items() if c % 2 == 1)
