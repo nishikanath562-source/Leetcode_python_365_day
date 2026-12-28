@@ -1,0 +1,33 @@
+class Solution(object):
+    def minLights(self, lights):
+        """
+        :type lights: List[int]
+        :rtype: int
+        """
+        n = len(lights)
+        freq = [0]*(n+1)
+        for i, b in enumerate(lights):
+            if b == 0:
+                continue
+
+            low = max(0, i-b)
+            high = min(i+b+1, n)
+            freq[low] += 1
+            freq[high] -= 1
+        for i in range(n):
+            freq[i+1] += freq[i]
+
+        res = 0
+        start = 0
+        while start < n:
+            if freq[start] <= 0:
+                end = start +1
+                while end < n and freq[end] <= 0:
+                    end += 1
+                cnt = end-start
+                res += (cnt//3 + (0 if cnt%3 == 0 else 1))
+                start = end
+            else:
+                start += 1
+        return res
+                
